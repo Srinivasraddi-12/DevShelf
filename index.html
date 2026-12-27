@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevShelf — Portfolio & Project Log</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>DevShelf</h1>
+      </div>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme">Theme</button>
+    </header>
+
+    <section class="card hero">
+      <p class="eyebrow">Student Build Log</p>
+      <h2>Projects &amp; Notes</h2>
+      <p class="subtitle">Simple static pages and browser tools shipped to GitHub Pages.</p>
+      <div class="links">
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+
+    <main class="card">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-tag="all" type="button">All</button>
+          <button class="filter-btn" data-tag="web" type="button">Website</button>
+          <button class="filter-btn" data-tag="app" type="button">Web App</button>
+        </div>
+      </div>
+      <ul id="project-list" class="list"></ul>
+    </main>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Build Notes</h2>
+        <span id="note-count" class="badge">0</span>
+      </div>
+      <form id="note-form" class="form-row">
+        <input id="note-input" type="text" placeholder="Add a quick note (e.g., Pushed v1 to Pages)" maxlength="90" required />
+        <button type="submit" class="primary-btn">Add Note</button>
+      </form>
+      <ul id="note-list" class="list"></ul>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
